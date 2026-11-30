@@ -1,0 +1,23 @@
+{
+  "name": "@patchspool/server",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "dev": "bun run --hot src/index.ts",
+    "build": "bun build src/index.ts --outdir dist --target bun"
+  },
+  "dependencies": {
+    "@clerk/backend": "^3.2.8",
+    "@hono/zod-validator": "^0.7.6",
+    "@patchspool/database": "workspace:*",
+    "@patchspool/shared": "workspace:*",
+    "@openrouter/ai-sdk-provider": "^2.10.0",
+    "ai": "^6.0.184",
+    "dotenv": "^17.4.1",
+    "hono": "^4.12.12",
+    "zod": "^4.3.6"
+  }
+}
